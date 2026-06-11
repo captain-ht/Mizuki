@@ -69,36 +69,81 @@ const style = Astro.props.style;
 
 <script>
 	function closeAnnouncement() {
-		// 通过data-id属性找到整个widget-layout元素
 		const widgetLayouts = document.querySelectorAll(
 			'widget-layout[data-id="announcement"]',
 		);
 		if (widgetLayouts.length > 0) {
 			widgetLayouts.forEach((widget) => {
-				// 隐藏整个widget-layout元素
 				(widget as HTMLElement).style.display = "none";
 			});
-			// 保存关闭状态到localStorage
 			localStorage.setItem("announcementClosed", "true");
 		}
 	}
 
-	// 页面加载时检查是否已关闭
-	document.addEventListener("DOMContentLoaded", function () {
+	// 重置公告栏显示状态（暴露到全局供控制台调用）
+	function resetAnnouncement() {
+		localStorage.removeItem("announcementClosed");
 		const widgetLayouts = document.querySelectorAll(
 			'widget-layout[data-id="announcement"]',
 		);
+		widgetLayouts.forEach((widget) => {
+			(widget as HTMLElement).style.display = "";
+		});
+	}
 
-		if (
-			widgetLayouts.length > 0 &&
-			localStorage.getItem("announcementClosed") === "true"
-		) {
-			widgetLayouts.forEach((widget) => {
-				(widget as HTMLElement).style.display = "none";
-			});
+	// 诊断函数（暴露到全局供控制台调用）
+	function diagnoseAnnouncement() {
+		const isClosed = localStorage.getItem("announcementClosed") === "true";
+		const widgetLayouts = document.querySelectorAll(
+			'widget-layout[data-id="announcement"]',
+		);
+		return {
+			isClosed,
+			widgetLayoutFound: widgetLayouts.length > 0,
+			widgetLayoutCount: widgetLayouts.length,
+		};
+	}
+
+	// 检查并应用状态（支持延迟加载和自定义元素等待）
+	function checkAnnouncementState() {
+		if (!customElements.get("widget-layout")) {
+			setTimeout(checkAnnouncementState, 100);
+			return;
+		}
+		const widgetLayouts = document.querySelectorAll(
+			'widget-layout[data-id="announcement"]',
+		);
+		const isClosed = localStorage.getItem("announcementClosed") === "true";
+		widgetLayouts.forEach((widget) => {
+			(widget as HTMLElement).style.display = isClosed ? "none" : "";
+		});
+	}
+
+	// 页面加载时检查
+	document.addEventListener("DOMContentLoaded", () => {
+		setTimeout(checkAnnouncementState, 50);
+	});
+
+	// 支持 Swup 页面过渡
+	document.addEventListener("swup:page:view", () => {
+		setTimeout(checkAnnouncementState, 100);
+	});
+	document.addEventListener("swup:content:replace", () => {
+		setTimeout(checkAnnouncementState, 100);
+	});
+	document.addEventListener("swup:enable", () => {
+		const swup = (window as Window & { swup?: { hooks?: { on: (event: string, callback: () => void) => void } } }).swup;
+		if (swup?.hooks) {
+			swup.hooks.on("page:view", () => setTimeout(checkAnnouncementState, 100));
+			swup.hooks.on("content:replace", () => setTimeout(checkAnnouncementState, 100));
 		}
 	});
 
-	// 使公告栏函数全局可用
+	// 初始化
+	setTimeout(checkAnnouncementState, 50);
+
+	// 暴露全局函数
 	window.closeAnnouncement = closeAnnouncement;
+	(window as Window & { resetAnnouncement?: () => void }).resetAnnouncement = resetAnnouncement;
+	(window as Window & { diagnoseAnnouncement?: () => ReturnType<typeof diagnoseAnnouncement> }).diagnoseAnnouncement = diagnoseAnnouncement;
 </script>

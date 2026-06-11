@@ -45,14 +45,14 @@ import { LinkPreset } from "../types/config";
  *
  * 【单级菜单】（无 children，直接作为导航项显示）
  *   {
- *     name: "About",
+ *     name: "关于",
  *     url: "/about/",
  *     icon: "material-symbols:info",
  *   }
  *
  * 【一级下拉菜单】（一个父级 + 多个子项）
  *   {
- *     name: "Links",
+ *     name: "链接",
  *     url: "/links/",
  *     icon: "material-symbols:link",
  *     children: [
@@ -69,7 +69,7 @@ import { LinkPreset } from "../types/config";
  *     icon: "material-symbols:more-horiz",
  *     children: [
  *       LinkPreset.Projects,                                    // 使用预设
- *       { name: "Skills", url: "/skills/", icon: "material-symbols:psychology" }, // 自定义
+ *       { name: "技能", url: "/skills/", icon: "material-symbols:psychology" }, // 自定义
  *     ]
  *   }
  *
@@ -135,13 +135,13 @@ export const navBarConfig: NavBarConfig = {
 
 		// 自定义一级下拉菜单示例：外部链接集合
 		{
-			name: "Links",
+			name: "链接",
 			url: "/links/",
 			icon: "material-symbols:link",
 			children: [
 				{
 					name: "GitHub",
-					url: "https://github.com/LyraVoid/Mizuki",
+					url: "https://github.com/captain-ht/Mizuki",
 					external: true, // 外部链接，新标签页打开
 					icon: "fa7-brands:github",
 				},
@@ -153,7 +153,7 @@ export const navBarConfig: NavBarConfig = {
 				},
 				{
 					name: "Gitee",
-					url: "https://gitee.com/matsuzakayuki/Mizuki",
+					url: "https://gitee.com/matsuzakayuki",
 					external: true,
 					icon: "mdi:git",
 				},
@@ -162,27 +162,27 @@ export const navBarConfig: NavBarConfig = {
 
 		// 自定义一级下拉菜单示例：个人内容页面
 		{
-			name: "My",
+			name: "我的",
 			url: "/content/",
 			icon: "material-symbols:person",
 			children: [
 				{
-					name: "Anime",
+					name: "番剧",
 					url: "/anime/",
 					icon: "material-symbols:movie",
 				},
 				{
-					name: "Diary",
+					name: "日记",
 					url: "/diary/",
 					icon: "material-symbols:book",
 				},
 				{
-					name: "Gallery",
+					name: "相册",
 					url: "/albums/",
 					icon: "material-symbols:photo-library",
 				},
 				{
-					name: "Devices",
+					name: "设备",
 					url: "/devices/",
 					icon: "material-symbols:devices",
 					external: false, // 内部链接，当前页导航
@@ -192,17 +192,17 @@ export const navBarConfig: NavBarConfig = {
 
 		// 自定义一级下拉菜单示例：关于相关
 		{
-			name: "About",
+			name: "关于",
 			url: "/content/",
 			icon: "material-symbols:info",
 			children: [
 				{
-					name: "About",
+					name: "关于",
 					url: "/about/",
 					icon: "material-symbols:person",
 				},
 				{
-					name: "Friends",
+					name: "友链",
 					url: "/friends/",
 					icon: "material-symbols:group",
 				},
@@ -211,22 +211,22 @@ export const navBarConfig: NavBarConfig = {
 
 		// 自定义一级下拉菜单示例：其他页面
 		{
-			name: "Others",
+			name: "其他",
 			url: "#", // "#" 作为占位 URL，点击不会跳转
 			icon: "material-symbols:more-horiz",
 			children: [
 				{
-					name: "Projects",
+					name: "项目",
 					url: "/projects/",
 					icon: "material-symbols:work",
 				},
 				{
-					name: "Skills",
+					name: "技能",
 					url: "/skills/",
 					icon: "material-symbols:psychology",
 				},
 				{
-					name: "Timeline",
+					name: "时间线",
 					url: "/timeline/",
 					icon: "material-symbols:timeline",
 				},

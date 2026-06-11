@@ -367,6 +367,13 @@ enum I18nKey {
 	randomPosts = "randomPosts",
 	smartRecommend = "smartRecommend",
 	randomRecommend = "randomRecommend",
+	// Font mode
+	fontZenMaruGothic = "fontZenMaruGothic",
+	fontHanalei = "fontHanalei",
+	fontSourceHanSerif = "fontSourceHanSerif",
+	fontDroidSans = "fontDroidSans",
+	fontHuninn = "fontHuninn",
+
 }
 
 export default I18nKey;

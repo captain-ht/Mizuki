@@ -375,4 +375,9 @@ export const zh_CN: Translation = {
 	[Key.randomPosts]: "随机文章",
 	[Key.smartRecommend]: "智能推荐",
 	[Key.randomRecommend]: "随机推荐",
+	[Key.fontZenMaruGothic]: "圆体",
+	[Key.fontHanalei]: "粉圆体",
+	[Key.fontSourceHanSerif]: "思源宋体",
+	[Key.fontDroidSans]: "Droid 黑体",
+	[Key.fontHuninn]: "粉圆体",
 };

@@ -391,4 +391,9 @@ export const ja: Translation = {
 	[Key.randomPosts]: "ランダムな投稿",
 	[Key.smartRecommend]: "スマート",
 	[Key.randomRecommend]: "ランダム",
+	[Key.fontZenMaruGothic]: "Zen Maru Gothic",
+	[Key.fontHanalei]: "Huninn",
+	[Key.fontSourceHanSerif]: "源ノ明朝",
+	[Key.fontDroidSans]: "Droid Sans",
+	[Key.fontHuninn]: "Huninn",
 };

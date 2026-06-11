@@ -43,8 +43,32 @@
   font-display: swap;
 }
 
+
+
+/* 导入 Source Han Serif (思源宋体) 字体 */
+@font-face {	font-family: "Source Han Serif CN";	src: url("/assets/font/SourceHanSerifCN-Regular.otf") format("opentype");	font-style: normal;	font-weight: 400;	font-display: swap;}
+
+/* 导入 Droid Sans Fallback 字体 */
+@font-face {	font-family: "Droid Sans Fallback";	src: url("/assets/font/DroidSansFallback.ttf") format("truetype");	font-style: normal;	font-weight: 400;	font-display: swap;}
+
+/* 导入 Huninn (jf open 粉圓) 字体 */
+@font-face {	font-family: "Huninn";	src: url("/assets/font/Huninn-Regular.ttf") format("truetype");	font-style: normal;	font-weight: 400;	font-display: swap;}
 /* 确保平滑滚动，并稳定滚动条宽度以避免布局左右抖动 */
 html {
+
+/* 字体模式样式 */
+.font-hanalei {
+  font-family: 'Huninn', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+}
+.font-source-han-serif {
+  font-family: 'Source Han Serif CN', 'STSong', 'SimSun', 'NSimSun', serif;
+}
+.font-droid-sans {
+  font-family: 'Droid Sans Fallback', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'SimHei', sans-serif;
+}
+.font-huninn {
+  font-family: 'Huninn', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+}
   scroll-behavior: smooth;
   /* 现代浏览器：为滚动条预留稳定空间 */
   scrollbar-gutter: stable;

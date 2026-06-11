@@ -1,7 +1,7 @@
 import { DARK_MODE, DEFAULT_THEME, LIGHT_MODE } from "@constants/constants";
 
 import { fullscreenWallpaperConfig, sakuraConfig, siteConfig } from "@/config";
-import type { LIGHT_DARK_MODE, WALLPAPER_MODE } from "@/types/config";
+import type { FONT_MODE, LIGHT_DARK_MODE, WALLPAPER_MODE } from "@/types/config";
 
 export function getDefaultHue(): number {
 	const fallback = "250";
@@ -414,4 +414,37 @@ export function setSakuraEnabled(enabled: boolean): void {
 	window.dispatchEvent(
 		new CustomEvent("sakura-toggle", { detail: { enabled } }),
 	);
+}
+
+// ─── Font Mode ─────────────────────────────────────────────────
+
+
+export function getStoredFontMode(): FONT_MODE {
+	return (
+		(localStorage.getItem("fontMode") as FONT_MODE) ||
+		siteConfig.font.defaultMode
+	);
+}
+
+export function setFontMode(mode: FONT_MODE): void {
+	localStorage.setItem("fontMode", mode);
+	window.dispatchEvent(
+		new CustomEvent("font-mode-change", { detail: { mode } }),
+	);
+	applyFontToDocument(mode);
+}
+
+export function applyFontToDocument(mode: FONT_MODE): void {
+	const body = document.body;
+	if (!body) return;
+
+	body.classList.remove(
+		"font-zen-maru-gothic",
+		"font-hanalei",
+		"font-source-han-serif",
+		"font-droid-sans",
+		"font-huninn",
+	);
+
+	body.classList.add(`font-${mode}`);
 }

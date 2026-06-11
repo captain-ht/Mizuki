@@ -388,4 +388,9 @@ export const en: Translation = {
 	[Key.randomPosts]: "Random Posts",
 	[Key.smartRecommend]: "Smart",
 	[Key.randomRecommend]: "Random",
+	[Key.fontZenMaruGothic]: "Zen Maru Gothic",
+	[Key.fontHanalei]: "Huninn",
+	[Key.fontSourceHanSerif]: "Source Han Serif",
+	[Key.fontDroidSans]: "Droid Sans",
+	[Key.fontHuninn]: "Huninn",
 };

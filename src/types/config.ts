@@ -312,6 +312,13 @@ export type WALLPAPER_MODE =
 	| typeof WALLPAPER_OVERLAY
 	| typeof WALLPAPER_NONE;
 
+export type FONT_MODE =
+	| typeof FONT_ZEN_MARU_GOTHIC
+	| typeof FONT_HANALEI
+	| typeof FONT_SOURCE_HAN_SERIF
+	| typeof FONT_DROID_SANS
+	| typeof FONT_HUNINN;
+
 export interface BlogPostData {
 	body: string;
 	title: string;
