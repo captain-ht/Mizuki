@@ -69,13 +69,15 @@ export interface SiteConfig {
 
 	// 添加字体配置
 	font: {
-		asciiFont: {
+		defaultMode: string;
+		allowSwitch: boolean;
+		asciiFont?: {
 			fontFamily: string;
 			fontWeight: string | number;
 			localFonts: string[];
 			enableCompress: boolean;
 		};
-		cjkFont: {
+		cjkFont?: {
 			fontFamily: string;
 			fontWeight: string | number;
 			localFonts: string[];

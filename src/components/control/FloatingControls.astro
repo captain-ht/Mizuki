@@ -23,9 +23,13 @@ const { headings = [] } = Astro.props;
 				<div class="floating-control-item" data-control-key="music">
 					<MusicFabButton client:idle />
 				</div>
-		<div class="floating-control-item" data-control-key="font">
-			<FontSwitch client:idle />
-		</div>
+			)
+	}
+	{
+		siteConfig.font.allowSwitch !== false && (
+			<div class="floating-control-item" data-control-key="font">
+				<FontSwitch client:idle />
+			</div>
 			)
 	}
 	{
