@@ -250,6 +250,7 @@ const { headings = [] } = Astro.props;
 			"floating-toc-btn",
 			"back-to-home-btn",
 			"back-to-top-btn",
+			"font-mode-switch",
 		];
 
 		function isButtonVisible(id) {
@@ -340,7 +341,9 @@ const { headings = [] } = Astro.props;
 							? "back-to-home-btn"
 							: key === "top"
 								? "back-to-top-btn"
-								: null;
+								: key === "font"
+									? "font-mode-switch"
+									: null;
 
 				if (!id) {
 					continue;
