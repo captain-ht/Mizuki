@@ -1,0 +1,117 @@
+---
+import { PageHeader } from "@components/features/page-header";
+import MainGridLayout from "@layouts/MainGridLayout.astro";
+import { Icon } from "astro-icon/components";
+
+import { siteConfig } from "../config";
+import { teachingExperiences } from "../data/experiences";
+
+if (!siteConfig.featurePages.experiences) {
+	return Astro.redirect("/404/");
+}
+
+const title = "日常经历和感悟";
+const subtitle = "记录教学实践中的成长、方法与思考";
+---
+
+<MainGridLayout title={title} description={subtitle}>
+	<script>
+		import("../scripts/right-sidebar-layout.js");
+	</script>
+
+	<div class="card-base w-full rounded-[var(--radius-large)] px-5 py-6 sm:px-9">
+		<PageHeader title={title} subtitle={subtitle} />
+
+		<div class="experience-intro">
+			<Icon name="material-symbols:school-rounded" />
+			<p>
+				从一对一家教、辅导班助教到独立承担小班课程，每一次教学都让我更理解：真正有效的辅导，不只是讲完知识，而是看见学生正在怎样理解。
+			</p>
+		</div>
+
+		<ol class="experience-list">
+			{
+				teachingExperiences.map((experience, index) => (
+					<li class="experience-item">
+						<div class="experience-marker" aria-hidden="true">
+							{String(index + 1).padStart(2, "0")}
+						</div>
+						<article class="experience-card">
+							<div class="experience-meta">
+								<span>{experience.period}</span>
+								<span>{experience.audience}</span>
+								{experience.location && <span>{experience.location}</span>}
+							</div>
+							<h2>{experience.title}</h2>
+							<p class="experience-summary">{experience.summary}</p>
+
+							<ul class="experience-highlights">
+								{experience.highlights.map((highlight) => (
+									<li>
+										<Icon name="material-symbols:check-circle-rounded" />
+										<span>{highlight}</span>
+									</li>
+								))}
+							</ul>
+
+							<div class="experience-reflection">
+								<strong>教学感悟</strong>
+								<p>{experience.reflection}</p>
+							</div>
+
+							<div class="experience-tags">
+								{experience.tags.map((tag) => <span>{tag}</span>)}
+							</div>
+						</article>
+					</li>
+				))
+			}
+		</ol>
+	</div>
+</MainGridLayout>
+
+<style>
+	.experience-intro {
+		display: flex;
+		gap: 0.9rem;
+		align-items: flex-start;
+		margin: 0 0 2rem;
+		padding: 1rem 1.15rem;
+		border: 1px solid color-mix(in srgb, var(--primary) 28%, var(--line-divider));
+		border-radius: var(--radius-large);
+		background: color-mix(in srgb, var(--card-bg) 88%, var(--primary) 12%);
+	}
+
+	.experience-intro :global(svg) {
+		flex: 0 0 auto;
+		width: 1.65rem;
+		height: 1.65rem;
+		color: var(--primary);
+	}
+
+	.experience-intro p { margin: 0; line-height: 1.8; }
+	.experience-list { margin: 0; padding: 0; list-style: none; }
+	.experience-item { position: relative; display: grid; grid-template-columns: 3rem 1fr; gap: 1rem; padding-bottom: 1.5rem; }
+	.experience-item:not(:last-child)::before { content: ""; position: absolute; top: 3rem; bottom: 0; left: 1.47rem; width: 2px; background: var(--line-divider); }
+	.experience-marker { position: relative; z-index: 1; display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 999px; background: var(--primary); color: white; font-size: 0.82rem; font-weight: 800; box-shadow: 0 0.45rem 1rem color-mix(in srgb, var(--primary) 28%, transparent); }
+	.experience-card { padding: 1.35rem; border: 1px solid var(--line-divider); border-radius: var(--radius-large); background: color-mix(in srgb, var(--card-bg) 95%, var(--primary) 5%); }
+	.experience-card h2 { margin: 0.55rem 0 0.8rem; font-size: 1.28rem; }
+	.experience-meta, .experience-tags { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+	.experience-meta span, .experience-tags span { padding: 0.28rem 0.68rem; border-radius: 999px; background: var(--btn-plain-bg-hover); font-size: 0.78rem; }
+	.experience-meta span:first-child { background: color-mix(in srgb, var(--primary) 18%, var(--card-bg)); color: var(--primary); font-weight: 700; }
+	.experience-summary { margin: 0; line-height: 1.85; color: color-mix(in srgb, currentColor 78%, transparent); }
+	.experience-highlights { display: grid; gap: 0.55rem; margin: 1rem 0; padding: 0; list-style: none; }
+	.experience-highlights li { display: flex; gap: 0.55rem; align-items: flex-start; line-height: 1.65; }
+	.experience-highlights :global(svg) { flex: 0 0 auto; width: 1.15rem; height: 1.15rem; margin-top: 0.25rem; color: var(--primary); }
+	.experience-reflection { margin-top: 1rem; padding: 1rem; border-left: 3px solid var(--primary); border-radius: 0 var(--radius-large) var(--radius-large) 0; background: var(--btn-plain-bg-hover); }
+	.experience-reflection strong { color: var(--primary); }
+	.experience-reflection p { margin: 0.45rem 0 0; line-height: 1.75; }
+	.experience-tags { margin-top: 1rem; }
+
+	@media (max-width: 640px) {
+		.experience-item { grid-template-columns: 2.4rem 1fr; gap: 0.65rem; }
+		.experience-marker { width: 2.4rem; height: 2.4rem; }
+		.experience-item:not(:last-child)::before { top: 2.4rem; left: 1.17rem; }
+		.experience-card { padding: 1rem; }
+	}
+</style>

@@ -622,13 +622,13 @@ This is [an example](http://example.com/ "Title") inline link.
 
 代码：
 
-    See my [About](/about/) page for details.
+    See my [Resume](/resume/) page for details.
 
 预览：
 
 ---
 
-See my [About](/about/) page for details.
+See my [Resume](/resume/) page for details.
 
 ---
 

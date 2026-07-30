@@ -1,6 +1,6 @@
 enum I18nKey {
 	home = "home",
-	about = "about",
+	resume = "resume",
 	archive = "archive",
 	search = "search",
 	other = "other",
@@ -8,7 +8,6 @@ enum I18nKey {
 	// 导航栏标题
 	navLinks = "navLinks",
 	navMy = "navMy",
-	navAbout = "navAbout",
 	navOthers = "navOthers",
 
 	tags = "tags",
@@ -46,45 +45,9 @@ enum I18nKey {
 	author = "author",
 	publishedAt = "publishedAt",
 	license = "license",
-	friends = "friends",
-	friendsSubtitle = "friendsSubtitle",
-	friendsSearchPlaceholder = "friendsSearchPlaceholder",
-	friendsFilterAll = "friendsFilterAll",
-	friendsNoResults = "friendsNoResults",
-	friendsVisit = "friendsVisit",
-	friendsCopyLink = "friendsCopyLink",
-	friendsCopySuccess = "friendsCopySuccess",
-	friendsTags = "friendsTags",
-	anime = "anime",
-	diary = "diary",
-
-	// 番剧页面
-	animeTitle = "animeTitle",
-	animeSubtitle = "animeSubtitle",
-	animeStatusWatching = "animeStatusWatching",
-	animeStatusCompleted = "animeStatusCompleted",
-	animeStatusPlanned = "animeStatusPlanned",
-	animeStatusOnHold = "animeStatusOnHold",
-	animeStatusDropped = "animeStatusDropped",
-	animeFilterAll = "animeFilterAll",
-	animeYear = "animeYear",
-	animeStudio = "animeStudio",
-	animeEmpty = "animeEmpty",
-	animeEmptyBangumi = "animeEmptyBangumi",
-	animeEmptyBilibili = "animeEmptyBilibili",
-	animeEmptyLocal = "animeEmptyLocal",
-	animeConfigBilibili = "animeConfigBilibili",
-	animeConfigBangumi = "animeConfigBangumi",
-
-	// 短文页面
-	diarySubtitle = "diarySubtitle",
-	diaryNoResults = "diaryNoResults",
-	diaryCount = "diaryCount",
-
-	diaryTips = "diaryTips",
-	diaryMinutesAgo = "diaryMinutesAgo",
-	diaryHoursAgo = "diaryHoursAgo",
-	diaryDaysAgo = "diaryDaysAgo",
+	filterAll = "filterAll",
+	watchlist = "watchlist",
+	experiences = "experiences",
 
 	// 404页面
 	notFound = "notFound",
@@ -126,11 +89,6 @@ enum I18nKey {
 	albumsPhotosCount = "albumsPhotosCount",
 	albumsFilterAll = "albumsFilterAll",
 	albumsNoResults = "albumsNoResults",
-
-	// 设备页面
-	devices = "devices",
-	devicesSubtitle = "devicesSubtitle",
-	devicesViewDetails = "devicesViewDetails",
 
 	// 项目展示页面
 	projects = "projects",
@@ -373,7 +331,6 @@ enum I18nKey {
 	fontSourceHanSerif = "fontSourceHanSerif",
 	fontDroidSans = "fontDroidSans",
 	fontHuninn = "fontHuninn",
-
 }
 
 export default I18nKey;

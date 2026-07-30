@@ -3,7 +3,7 @@ import type { Translation } from "../translation";
 
 export const en: Translation = {
 	[Key.home]: "Home",
-	[Key.about]: "About",
+	[Key.resume]: "Resume",
 	[Key.archive]: "Archive",
 	[Key.search]: "Search",
 	[Key.other]: "Other",
@@ -11,7 +11,6 @@ export const en: Translation = {
 	// Navigation bar titles
 	[Key.navLinks]: "Links",
 	[Key.navMy]: "My",
-	[Key.navAbout]: "About",
 	[Key.navOthers]: "Others",
 
 	[Key.tags]: "Tags",
@@ -26,15 +25,7 @@ export const en: Translation = {
 	[Key.announcementClose]: "Close",
 
 	[Key.comments]: "Comments",
-	[Key.friends]: "Friends",
-	[Key.friendsSubtitle]: "Discover more great websites",
-	[Key.friendsSearchPlaceholder]: "Search friend's name or description...",
-	[Key.friendsFilterAll]: "All",
-	[Key.friendsNoResults]: "No matching friends found",
-	[Key.friendsVisit]: "Visit",
-	[Key.friendsCopyLink]: "Copy Link",
-	[Key.friendsCopySuccess]: "Copied",
-	[Key.friendsTags]: "Tags",
+	[Key.filterAll]: "All",
 	[Key.untitled]: "Untitled",
 	[Key.uncategorized]: "Uncategorized",
 	[Key.noTags]: "No Tags",
@@ -57,41 +48,8 @@ export const en: Translation = {
 	[Key.author]: "Author",
 	[Key.publishedAt]: "Published at",
 	[Key.license]: "License",
-	[Key.anime]: "Anime",
-	[Key.diary]: "Diary",
-
-	// Anime Page
-	[Key.animeTitle]: "My Anime List",
-	[Key.animeSubtitle]: "Record my anime journey",
-	[Key.animeStatusWatching]: "Watching",
-	[Key.animeStatusCompleted]: "Completed",
-	[Key.animeStatusPlanned]: "Planned",
-	[Key.animeStatusOnHold]: "On Hold",
-	[Key.animeStatusDropped]: "Dropped",
-	[Key.animeFilterAll]: "All",
-	[Key.animeYear]: "Year",
-	[Key.animeStudio]: "Studio",
-	[Key.animeEmpty]: "No anime data available",
-	[Key.animeEmptyBangumi]:
-		"Please check Bangumi configuration or network connection",
-	[Key.animeEmptyBilibili]:
-		"Please check Bilibili configuration or network connection",
-	[Key.animeEmptyLocal]:
-		"Please add anime information in src/data/anime.ts file",
-	[Key.animeConfigBilibili]:
-		"Please set your Bilibili vmid in the src/config/siteConfig.ts file",
-	[Key.animeConfigBangumi]:
-		"Please set your Bangumi userId in the src/config/siteConfig.ts file",
-
-	// Diary Page
-	[Key.diarySubtitle]: "Share life, anytime, anywhere",
-	[Key.diaryNoResults]: "No matching moments",
-	[Key.diaryCount]: "entries",
-
-	[Key.diaryTips]: "Only show the latest 30 diary entries",
-	[Key.diaryMinutesAgo]: "minutes ago",
-	[Key.diaryHoursAgo]: "hours ago",
-	[Key.diaryDaysAgo]: "days ago",
+	[Key.watchlist]: "Shows & Novels",
+	[Key.experiences]: "Experiences & Reflections",
 
 	// 404 Page
 	[Key.notFound]: "404",
@@ -132,10 +90,6 @@ export const en: Translation = {
 		"No albums have been created yet. Go add some beautiful memories!",
 	[Key.albumsBackToList]: "Back to Albums",
 
-	// Devices Page
-	[Key.devices]: "My Devices",
-	[Key.devicesSubtitle]: "Here are the devices I use in my daily life",
-	[Key.devicesViewDetails]: "View Details",
 	[Key.albumsPhotoCount]: "photo",
 	[Key.albumsPhotosCount]: "photos",
 	[Key.albumsFilterAll]: "All",

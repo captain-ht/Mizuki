@@ -1,0 +1,166 @@
+---
+import { getEntry, render } from "astro:content";
+import Comment from "@components/comment/index.astro";
+import { PageHeader } from "@components/features/page-header";
+import Markdown from "@components/misc/Markdown.astro";
+
+import I18nKey from "../i18n/i18nKey";
+import { i18n } from "../i18n/translation";
+import MainGridLayout from "../layouts/MainGridLayout.astro";
+
+const resumePost = await getEntry("spec", "resume");
+
+if (!resumePost) {
+	throw new Error("Resume page content not found");
+}
+
+const { Content } = await render(resumePost);
+const title = i18n(I18nKey.resume);
+---
+
+<MainGridLayout title={title}>
+	<!-- 引入右侧边栏布局管理器 -->
+	<script>
+		import("../scripts/right-sidebar-layout.js");
+	</script>
+	<div
+		class="flex w-full rounded-[var(--radius-large)] overflow-hidden relative min-h-32"
+	>
+		<div class="card-base z-10 px-9 py-6 relative w-full">
+			<PageHeader title={title} />
+
+			<!-- 从MD文件读取的内容 -->
+			<Markdown class="mt-2">
+				<Content />
+			</Markdown>
+		</div>
+	</div>
+
+	<div class="mt-4">
+		<Comment path="/resume/" />
+	</div>
+</MainGridLayout>
+
+<style>
+	:global(.resume-profile) {
+		display: grid;
+		grid-template-columns: minmax(9rem, 12rem) 1fr;
+		gap: 1.75rem;
+		align-items: center;
+		margin: 0.75rem 0 2.25rem;
+		padding: 1.5rem;
+		border: 1px solid var(--line-divider);
+		border-radius: var(--radius-large);
+		background: color-mix(in srgb, var(--card-bg) 88%, var(--primary) 12%);
+	}
+
+	:global(.resume-profile > img) {
+		width: 100%;
+		aspect-ratio: 3 / 4;
+		object-fit: cover;
+		border-radius: calc(var(--radius-large) - 0.25rem);
+		box-shadow: 0 0.75rem 2rem rgb(0 0 0 / 14%);
+	}
+
+	:global(.resume-profile h2) {
+		margin: 0.25rem 0 0.75rem;
+	}
+
+	:global(.resume-profile p) {
+		margin: 0;
+	}
+
+	:global(.resume-eyebrow) {
+		color: var(--primary);
+		font-size: 0.85rem;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+	}
+
+	:global(.resume-tags) {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin-top: 1rem;
+	}
+
+	:global(.resume-tags span) {
+		padding: 0.3rem 0.7rem;
+		border-radius: 999px;
+		background: var(--btn-plain-bg-hover);
+		font-size: 0.82rem;
+	}
+
+	:global(.certificate-gallery) {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 1rem;
+		margin-top: 1.25rem;
+	}
+
+	:global(.certificate-card) {
+		margin: 0;
+		overflow: hidden;
+		border: 1px solid var(--line-divider);
+		border-radius: var(--radius-large);
+		background: var(--card-bg);
+		box-shadow: 0 0.4rem 1.25rem rgb(0 0 0 / 8%);
+	}
+
+	:global(.certificate-image) {
+		position: relative;
+		aspect-ratio: 3 / 4;
+		overflow: hidden;
+		background: white;
+	}
+
+	:global(.certificate-image img) {
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: contain;
+	}
+
+	:global(.certificate-card--landscape .certificate-image) {
+		aspect-ratio: 4 / 3;
+	}
+
+	:global(.certificate-card--landscape .certificate-image img) {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		width: 75%;
+		height: 133.333%;
+	}
+
+	:global(.certificate-card--clockwise .certificate-image img) {
+		transform: translate(-50%, -50%) rotate(90deg);
+	}
+
+	:global(.certificate-card--counterclockwise .certificate-image img) {
+		transform: translate(-50%, -50%) rotate(-90deg);
+	}
+
+	:global(.certificate-card figcaption) {
+		padding: 0.85rem 1rem;
+		font-size: 0.88rem;
+		font-weight: 600;
+		line-height: 1.5;
+	}
+
+	@media (max-width: 640px) {
+		:global(.resume-profile) {
+			grid-template-columns: 1fr;
+			padding: 1rem;
+		}
+
+		:global(.resume-profile > img) {
+			width: min(11rem, 58vw);
+			margin-inline: auto;
+		}
+
+		:global(.certificate-gallery) {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>

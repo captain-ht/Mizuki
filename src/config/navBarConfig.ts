@@ -15,10 +15,8 @@ import { LinkPreset } from "../types/config";
  *   可用的预设值：
  *     LinkPreset.Home       → 首页
  *     LinkPreset.Archive    → 归档
- *     LinkPreset.About      → 关于
- *     LinkPreset.Friends    → 友链
- *     LinkPreset.Anime      → 番剧
- *     LinkPreset.Diary      → 日记
+ *     LinkPreset.Watchlist  → 追剧与小说
+ *     LinkPreset.Experiences → 日常经历和感悟
  *     LinkPreset.Albums     → 相册
  *     LinkPreset.Projects   → 项目
  *     LinkPreset.Skills     → 技能
@@ -45,9 +43,9 @@ import { LinkPreset } from "../types/config";
  *
  * 【单级菜单】（无 children，直接作为导航项显示）
  *   {
- *     name: "关于",
- *     url: "/about/",
- *     icon: "material-symbols:info",
+ *     name: "简历",
+ *     url: "/resume/",
+ *     icon: "material-symbols:badge",
  *   }
  *
  * 【一级下拉菜单】（一个父级 + 多个子项）
@@ -133,9 +131,9 @@ export const navBarConfig: NavBarConfig = {
 		// 预设链接：归档
 		LinkPreset.Archive,
 
-		// 自定义一级下拉菜单示例：外部链接集合
+		// 常用资源
 		{
-			name: "链接",
+			name: "相关资源链接",
 			url: "/links/",
 			icon: "material-symbols:link",
 			children: [
@@ -146,16 +144,22 @@ export const navBarConfig: NavBarConfig = {
 					icon: "fa7-brands:github",
 				},
 				{
-					name: "Bilibili",
-					url: "https://space.bilibili.com/701864046",
+					name: "初中必背",
+					url: "https://pan.quark.cn/s/37265531b3b6",
 					external: true,
-					icon: "fa7-brands:bilibili",
+					icon: "material-symbols:menu-book-rounded",
 				},
 				{
-					name: "Gitee",
-					url: "https://gitee.com/matsuzakayuki",
+					name: "初中电子课本",
+					url: "https://pan.quark.cn/s/79ad5e8aef51",
 					external: true,
-					icon: "mdi:git",
+					icon: "material-symbols:library-books-rounded",
+				},
+				{
+					name: "初中各科思维导图",
+					url: "https://pan.quark.cn/s/4a0415278381",
+					external: true,
+					icon: "material-symbols:account-tree-rounded",
 				},
 			],
 		},
@@ -167,14 +171,14 @@ export const navBarConfig: NavBarConfig = {
 			icon: "material-symbols:person",
 			children: [
 				{
-					name: "番剧",
-					url: "/anime/",
-					icon: "material-symbols:movie",
+					name: "追剧与小说",
+					url: "/watchlist/",
+					icon: "material-symbols:video-library-rounded",
 				},
 				{
-					name: "日记",
-					url: "/diary/",
-					icon: "material-symbols:book",
+					name: "日常经历和感悟",
+					url: "/experiences/",
+					icon: "material-symbols:auto-stories-rounded",
 				},
 				{
 					name: "相册",
@@ -182,29 +186,9 @@ export const navBarConfig: NavBarConfig = {
 					icon: "material-symbols:photo-library",
 				},
 				{
-					name: "设备",
-					url: "/devices/",
-					icon: "material-symbols:devices",
-					external: false, // 内部链接，当前页导航
-				},
-			],
-		},
-
-		// 自定义一级下拉菜单示例：关于相关
-		{
-			name: "关于",
-			url: "/content/",
-			icon: "material-symbols:info",
-			children: [
-				{
-					name: "关于",
-					url: "/about/",
-					icon: "material-symbols:person",
-				},
-				{
-					name: "友链",
-					url: "/friends/",
-					icon: "material-symbols:group",
+					name: "简历",
+					url: "/resume/",
+					icon: "material-symbols:badge",
 				},
 			],
 		},

@@ -3,7 +3,7 @@ import type { Translation } from "../translation";
 
 export const ja: Translation = {
 	[Key.home]: "ホーム",
-	[Key.about]: "このブログについて",
+	[Key.resume]: "履歴書",
 	[Key.archive]: "アーカイブ",
 	[Key.search]: "検索",
 	[Key.other]: "その他",
@@ -11,7 +11,6 @@ export const ja: Translation = {
 	// ナビゲーションバータイトル
 	[Key.navLinks]: "リンク",
 	[Key.navMy]: "私の",
-	[Key.navAbout]: "情報",
 	[Key.navOthers]: "その他",
 
 	[Key.tags]: "タグ",
@@ -26,15 +25,7 @@ export const ja: Translation = {
 	[Key.announcementClose]: "閉じる",
 
 	[Key.comments]: "コメント",
-	[Key.friends]: "友達",
-	[Key.friendsSubtitle]: "もっと素敵なウェブサイトを見つける",
-	[Key.friendsSearchPlaceholder]: "友達の名前または説明を検索...",
-	[Key.friendsFilterAll]: "すべて",
-	[Key.friendsNoResults]: "一致する友達が見つかりません",
-	[Key.friendsVisit]: "訪問",
-	[Key.friendsCopyLink]: "リンク",
-	[Key.friendsCopySuccess]: "コピーしました",
-	[Key.friendsTags]: "タグ",
+	[Key.filterAll]: "すべて",
 	[Key.untitled]: "無題",
 	[Key.uncategorized]: "未分類",
 	[Key.noTags]: "タグはありません",
@@ -57,41 +48,8 @@ export const ja: Translation = {
 	[Key.author]: "著者",
 	[Key.publishedAt]: "公開日",
 	[Key.license]: "ライセンス",
-	[Key.anime]: "視聴したアニメ",
-	[Key.diary]: "日記",
-
-	// アニメページ
-	[Key.animeTitle]: "視聴したアニメ",
-	[Key.animeSubtitle]: "アニメの旅の記録です",
-	[Key.animeStatusWatching]: "視聴中",
-	[Key.animeStatusCompleted]: "完了",
-	[Key.animeStatusPlanned]: "検討中",
-	[Key.animeStatusOnHold]: "保留中",
-	[Key.animeStatusDropped]: "中断",
-	[Key.animeFilterAll]: "すべて",
-	[Key.animeYear]: "年",
-	[Key.animeStudio]: "スタジオ",
-	[Key.animeEmpty]: "アニメのデータはありません",
-	[Key.animeEmptyBangumi]:
-		"Bangumiの構成またはネットワークの接続を確認してください",
-	[Key.animeEmptyBilibili]:
-		"Bilibiliの構成またはネットワークの接続を確認してください",
-	[Key.animeEmptyLocal]:
-		"src/data/anime.tsファイルにアニメの情報を追加してください",
-	[Key.animeConfigBilibili]:
-		"src/config/siteConfig.tsファイルにBilibiliのvmidを設定してください",
-	[Key.animeConfigBangumi]:
-		"src/config/siteConfig.tsファイルにBangumiのユーザーIDを設定してください",
-
-	// 日記ページ
-	[Key.diarySubtitle]: "いつでも、どこでも生活を共有",
-	[Key.diaryNoResults]: "一致するモーメントはありません",
-	[Key.diaryCount]: "件の日記のエントリー",
-
-	[Key.diaryTips]: "最新の30件の日記のエントリーのみを表示",
-	[Key.diaryMinutesAgo]: "分前",
-	[Key.diaryHoursAgo]: "時間前",
-	[Key.diaryDaysAgo]: "日前",
+	[Key.watchlist]: "映像作品と小説",
+	[Key.experiences]: "日々の経験と振り返り",
 
 	// 404ページ
 	[Key.notFound]: "404",
@@ -133,10 +91,6 @@ export const ja: Translation = {
 		"まだアルバムが作成されていません。美しい思い出を追加しましょう!",
 	[Key.albumsBackToList]: "アルバムに戻る",
 
-	// デバイスページ
-	[Key.devices]: "デバイス",
-	[Key.devicesSubtitle]: "日常的に使用しているデバイスを紹介",
-	[Key.devicesViewDetails]: "詳細を表示",
 	[Key.albumsPhotoCount]: "件の写真",
 	[Key.albumsPhotosCount]: "件の写真",
 	[Key.albumsFilterAll]: "すべて",

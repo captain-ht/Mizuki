@@ -1,5 +1,10 @@
 import type {
 	DARK_MODE,
+	FONT_DROID_SANS,
+	FONT_HANALEI,
+	FONT_HUNINN,
+	FONT_SOURCE_HAN_SERIF,
+	FONT_ZEN_MARU_GOTHIC,
 	LIGHT_MODE,
 	WALLPAPER_BANNER,
 	WALLPAPER_FULLSCREEN,
@@ -33,14 +38,12 @@ export interface SiteConfig {
 
 	// 特色页面开关配置
 	featurePages: {
-		anime: boolean; // 番剧页面开关
-		diary: boolean; // 日记页面开关
-		friends: boolean; // 友链页面开关
+		watchlist: boolean; // 追剧与小说页面开关
+		experiences: boolean; // 日常经历和感悟页面开关
 		projects: boolean; // 项目页面开关
 		skills: boolean; // 技能页面开关
 		timeline: boolean; // 时间线页面开关
 		albums: boolean; // 相册页面开关
-		devices: boolean; // 设备页面开关
 	};
 
 	// 文章列表布局配置
@@ -84,28 +87,6 @@ export interface SiteConfig {
 			enableCompress: boolean;
 		};
 	};
-
-	// 添加bangumi配置
-	bangumi?: {
-		userId?: string; // Bangumi用户ID
-		fetchOnDev?: boolean;
-	};
-
-	// 添加bilibili配置
-	bilibili?: {
-		vmid?: string; // Bilibili用户ID (vmid)
-		fetchOnDev?: boolean; // 是否在开发环境下获取 Bilibili 数据
-		coverMirror?: string; // 封面图片镜像源（可选，默认为空字符串）
-		useWebp?: boolean; // 是否使用WebP格式（默认 true）
-	};
-
-	// 添加番剧页面配置
-	anime?: {
-		mode?: "bangumi" | "local" | "bilibili"; // 番剧页面模式
-	};
-
-	// 日记页面 Memos API 地址，客户端 fetch 获取动态数据
-	diaryApiUrl?: string;
 
 	// 标签样式配置
 	tagStyle?: {
@@ -207,14 +188,12 @@ export interface Favicon {
 export enum LinkPreset {
 	Home = 0,
 	Archive = 1,
-	About = 2,
-	Friends = 3,
-	Anime = 4,
-	Diary = 5,
-	Albums = 6,
-	Projects = 7,
-	Skills = 8,
-	Timeline = 9,
+	Watchlist = 2,
+	Experiences = 3,
+	Albums = 4,
+	Projects = 5,
+	Skills = 6,
+	Timeline = 7,
 }
 
 export interface NavBarLink {

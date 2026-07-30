@@ -9,30 +9,20 @@ export const LinkPresets: Record<LinkPreset, NavBarLink> = {
 		url: "/",
 		icon: "material-symbols:home",
 	},
-	[LinkPreset.About]: {
-		name: i18n(I18nKey.about),
-		url: "/about/",
-		icon: "material-symbols:person",
-	},
 	[LinkPreset.Archive]: {
 		name: i18n(I18nKey.archive),
 		url: "/archive/",
 		icon: "material-symbols:archive",
 	},
-	[LinkPreset.Friends]: {
-		name: i18n(I18nKey.friends),
-		url: "/friends/",
-		icon: "material-symbols:group",
+	[LinkPreset.Watchlist]: {
+		name: i18n(I18nKey.watchlist),
+		url: "/watchlist/",
+		icon: "material-symbols:video-library-rounded",
 	},
-	[LinkPreset.Anime]: {
-		name: i18n(I18nKey.anime),
-		url: "/anime/",
-		icon: "material-symbols:movie",
-	},
-	[LinkPreset.Diary]: {
-		name: i18n(I18nKey.diary),
-		url: "/diary/",
-		icon: "material-symbols:book",
+	[LinkPreset.Experiences]: {
+		name: i18n(I18nKey.experiences),
+		url: "/experiences/",
+		icon: "material-symbols:auto-stories-rounded",
 	},
 	[LinkPreset.Albums]: {
 		name: i18n(I18nKey.albums),

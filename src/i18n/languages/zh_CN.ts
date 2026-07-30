@@ -3,7 +3,7 @@ import type { Translation } from "../translation";
 
 export const zh_CN: Translation = {
 	[Key.home]: "主页",
-	[Key.about]: "关于我们",
+	[Key.resume]: "简历",
 	[Key.archive]: "归档",
 	[Key.search]: "搜索",
 	[Key.other]: "其他",
@@ -11,7 +11,6 @@ export const zh_CN: Translation = {
 	// 导航栏标题
 	[Key.navLinks]: "链接",
 	[Key.navMy]: "我的",
-	[Key.navAbout]: "关于",
 	[Key.navOthers]: "其他",
 
 	[Key.tags]: "标签",
@@ -26,15 +25,7 @@ export const zh_CN: Translation = {
 	[Key.announcementClose]: "关闭",
 
 	[Key.comments]: "评论",
-	[Key.friends]: "友链",
-	[Key.friendsSubtitle]: "发现更多优质网站",
-	[Key.friendsSearchPlaceholder]: "搜索友链名称或描述...",
-	[Key.friendsFilterAll]: "全部",
-	[Key.friendsNoResults]: "未找到匹配的友链",
-	[Key.friendsVisit]: "访问",
-	[Key.friendsCopyLink]: "复制链接",
-	[Key.friendsCopySuccess]: "已复制",
-	[Key.friendsTags]: "标签",
+	[Key.filterAll]: "全部",
 	[Key.untitled]: "无标题",
 	[Key.uncategorized]: "未分类",
 	[Key.noTags]: "无标签",
@@ -57,38 +48,8 @@ export const zh_CN: Translation = {
 	[Key.author]: "作者",
 	[Key.publishedAt]: "发布于",
 	[Key.license]: "许可协议",
-	[Key.anime]: "追番",
-	[Key.diary]: "日记",
-
-	// 番剧页面
-	[Key.animeTitle]: "我的追番记录",
-	[Key.animeSubtitle]: "记录我的二次元之旅",
-	[Key.animeStatusWatching]: "在看",
-	[Key.animeStatusCompleted]: "看过",
-	[Key.animeStatusPlanned]: "想看",
-	[Key.animeStatusOnHold]: "搁置",
-	[Key.animeStatusDropped]: "抛弃",
-	[Key.animeFilterAll]: "全部",
-	[Key.animeYear]: "年份",
-	[Key.animeStudio]: "制作",
-	[Key.animeEmpty]: "暂无追番数据",
-	[Key.animeEmptyBangumi]: "请检查 Bangumi 配置或网络连接",
-	[Key.animeEmptyBilibili]: "请检查 Bilibili 配置或网络连接",
-	[Key.animeEmptyLocal]: "请在 src/data/anime.ts 文件中添加番剧信息",
-	[Key.animeConfigBilibili]:
-		"请在 src/config/siteConfig.ts 文件中设置您的 Bilibili vmid",
-	[Key.animeConfigBangumi]:
-		"请在 src/config/siteConfig.ts 文件中设置您的 Bangumi userId",
-
-	// 短文页面
-	[Key.diarySubtitle]: "随时随地，分享生活",
-	[Key.diaryNoResults]: "没有匹配的日记",
-	[Key.diaryCount]: "条日记",
-
-	[Key.diaryTips]: "只展示最近30条日记",
-	[Key.diaryMinutesAgo]: "分钟前",
-	[Key.diaryHoursAgo]: "小时前",
-	[Key.diaryDaysAgo]: "天前",
+	[Key.watchlist]: "追剧与小说",
+	[Key.experiences]: "日常经历和感悟",
 
 	// 404页面
 	[Key.notFound]: "404",
@@ -130,11 +91,6 @@ export const zh_CN: Translation = {
 	[Key.albumsPhotosCount]: "张照片",
 	[Key.albumsFilterAll]: "全部",
 	[Key.albumsNoResults]: "没有匹配的相册",
-
-	// 设备页面
-	[Key.devices]: "我的设备",
-	[Key.devicesSubtitle]: "这里展示了我日常使用的各类设备",
-	[Key.devicesViewDetails]: "查看详情",
 
 	// 项目展示页面
 	[Key.projects]: "项目展示",

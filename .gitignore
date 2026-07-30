@@ -19,6 +19,9 @@ pnpm-debug.log*
 .env
 .env.production
 
+# private source materials (resumes, original certificates, IDs)
+private/
+
 # content repository (independent mode)
 /content/
 *.backup

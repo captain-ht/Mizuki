@@ -15,8 +15,6 @@ const targets = [
 	"sakura.png",
 	"images/albums/**/*.jpg",
 	"images/albums/**/*.jpeg",
-	"images/diary/*.jpg",
-	"images/device/*.png",
 	"assets/music/cover/*.jpg",
 ];
 

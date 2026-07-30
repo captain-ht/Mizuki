@@ -3,7 +3,7 @@ import type { Translation } from "../translation";
 
 export const zh_TW: Translation = {
 	[Key.home]: "首頁",
-	[Key.about]: "關於我們",
+	[Key.resume]: "履歷",
 	[Key.archive]: "歸檔",
 	[Key.search]: "搜尋",
 	[Key.other]: "其他",
@@ -11,7 +11,6 @@ export const zh_TW: Translation = {
 	// 導航欄標題
 	[Key.navLinks]: "連結",
 	[Key.navMy]: "我的",
-	[Key.navAbout]: "關於",
 	[Key.navOthers]: "其他",
 
 	[Key.tags]: "標籤",
@@ -26,15 +25,7 @@ export const zh_TW: Translation = {
 	[Key.announcementClose]: "關閉",
 
 	[Key.comments]: "評論",
-	[Key.friends]: "友鏈",
-	[Key.friendsSubtitle]: "發現更多優秀網站",
-	[Key.friendsSearchPlaceholder]: "搜索友鏈名稱或描述...",
-	[Key.friendsFilterAll]: "全部",
-	[Key.friendsNoResults]: "未找到匹配的友鏈",
-	[Key.friendsVisit]: "訪問",
-	[Key.friendsCopyLink]: "複製鏈接",
-	[Key.friendsCopySuccess]: "已複製",
-	[Key.friendsTags]: "標籤",
+	[Key.filterAll]: "全部",
 	[Key.untitled]: "無標題",
 	[Key.uncategorized]: "未分類",
 	[Key.noTags]: "無標籤",
@@ -57,43 +48,8 @@ export const zh_TW: Translation = {
 	[Key.author]: "作者",
 	[Key.publishedAt]: "發布於",
 	[Key.license]: "許可協議",
-	[Key.anime]: "追番",
-	[Key.diary]: "日記",
-
-	// 設備頁面
-	[Key.devices]: "我的設備",
-	[Key.devicesSubtitle]: "這裡展示了我日常使用的各類設備",
-	[Key.devicesViewDetails]: "查看詳情",
-
-	// 番劇頁面
-	[Key.animeTitle]: "我的追番記錄",
-	[Key.animeSubtitle]: "記錄我的二次元之旅",
-	[Key.animeStatusWatching]: "在看",
-	[Key.animeStatusCompleted]: "看過",
-	[Key.animeStatusPlanned]: "想看",
-	[Key.animeStatusOnHold]: "擱置",
-	[Key.animeStatusDropped]: "拋棄",
-	[Key.animeFilterAll]: "全部",
-	[Key.animeYear]: "年份",
-	[Key.animeStudio]: "製作",
-	[Key.animeEmpty]: "暫無追番資料",
-	[Key.animeEmptyBangumi]: "請檢查 Bangumi 設定或網路連線",
-	[Key.animeEmptyBilibili]: "請檢查 Bilibili 設定或網路連線",
-	[Key.animeEmptyLocal]: "請在 src/data/anime.ts 檔案中新增番劇資訊",
-	[Key.animeConfigBilibili]:
-		"請在 src/config/siteConfig.ts 檔案中設定您的 Bilibili vmid",
-	[Key.animeConfigBangumi]:
-		"請在 src/config/siteConfig.ts 檔案中設定您的 Bangumi userId",
-
-	// 短文頁面
-	[Key.diarySubtitle]: "隨時隨地，分享生活",
-	[Key.diaryNoResults]: "沒有匹配的日記",
-	[Key.diaryCount]: "條日記",
-
-	[Key.diaryTips]: "只展示最近30條日記",
-	[Key.diaryMinutesAgo]: "分鐘前",
-	[Key.diaryHoursAgo]: "小時前",
-	[Key.diaryDaysAgo]: "天前",
+	[Key.watchlist]: "追劇與小說",
+	[Key.experiences]: "日常經歷和感悟",
 
 	// 404頁面
 	[Key.notFound]: "404",
